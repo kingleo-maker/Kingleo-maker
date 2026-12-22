@@ -1,15 +1,26 @@
-Hi, I'm King 👑 Leo (Babatunde Olayinka Joshua)
+👑 KING LEO — Website Developer
 
-I'm an aspiring Frontend Developer based in Lagos, Nigeria.
+Building Modern, Fast & Beautiful Websites from
 
-I'm currently learning HTML & CSS and building real projects to improve my skills.
+ Lagos, Nigeria 🇳🇬
 
-🔭 Currently building: Crystal Forex — a forex learning & mentorship website
+Hi, I'm king 👑 Leo. I build real, working websites that bring customers — not just designs.
 
-🌱 Currently learning: HTML, CSS, Git & GitHub
+ 🚀 What I Do
+- 🌐 Business Websites & Landing Pages
+- 🛒 E-commerce & Food Ordering Websites
+- 💹 Fintech Websites
+- 📱 Fully Responsive | ⚡ Fast | 🔍 SEO-Friendly
 
-🎯 Goal: Become a professional Frontend Developer
+🛠️ Stack
+HTML • CSS • JavaScript • React • Tailwind • Figma
 
-📫 Reach me: kingdaleo.dev@gmail.com
+📫 Contact Me
 
-Skills: HTML | CSS | Git | GitHub
+📧 kingdaleo.dev@gmail.com
+
+💬 [WhatsApp Me](https://wa.me/2349068412031?text=Hello%20King%20Leo!%20I%20want%20a%20website)
+
+🌐 [Portfolio](https://kingleo-maker.github.io/)
+
+> I build websites that blend clean code, stunning design and real business results.
